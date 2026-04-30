@@ -1,0 +1,29 @@
+{
+  "Flutter Screen (StatelessWidget)": {
+    "prefix": "screen",
+    "body": [
+      "import 'package:flutter/material.dart';",
+      "",
+      "class ${1:MyScreen} extends StatelessWidget {",
+      "  const ${1:MyScreen}({super.key});",
+      "",
+      "  @override",
+      "  Widget build(BuildContext context) {",
+      "    return Scaffold(",
+      "      appBar: AppBar(",
+      "        backgroundColor: Colors.indigo,",
+      "        foregroundColor: Colors.white,",
+      "        centerTitle: true,",
+      "        title: const Text('${2:Título}',",
+      "            style: TextStyle(fontWeight: FontWeight.bold)),",
+      "      ),",
+      "      body: const Center(",
+      "        child: Text('${2:Título}'),",
+      "      ),",
+      "    );",
+      "  }",
+      "}"
+    ],
+    "description": "Crea un screen StatelessWidget con Scaffold y AppBar"
+  }
+}
